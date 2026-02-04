@@ -1,0 +1,31 @@
+/* XShare Extension - Content Script Styles */
+
+.xshare-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 12px;
+  height: 32px;
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #f59e0b, #f97316);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-left: 8px;
+}
+
+.xshare-btn:hover {
+  background: linear-gradient(135deg, #d97706, #ea580c);
+  transform: scale(1.05);
+}
+
+.xshare-btn:active {
+  transform: scale(0.98);
+}
+
+.xshare-btn svg {
+  flex-shrink: 0;
+}
